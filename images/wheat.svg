@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#fbe7b0"/></linearGradient>
+    <g id="stalk">
+      <line x1="0" y1="0" x2="0" y2="150" stroke="#b7851a" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#e2a72e">
+        <ellipse cx="-9" cy="10" rx="7" ry="15" transform="rotate(-25 -9 10)"/><ellipse cx="9" cy="10" rx="7" ry="15" transform="rotate(25 9 10)"/>
+        <ellipse cx="-9" cy="32" rx="7" ry="15" transform="rotate(-25 -9 32)"/><ellipse cx="9" cy="32" rx="7" ry="15" transform="rotate(25 9 32)"/>
+        <ellipse cx="-9" cy="54" rx="7" ry="15" transform="rotate(-25 -9 54)"/><ellipse cx="9" cy="54" rx="7" ry="15" transform="rotate(25 9 54)"/>
+        <ellipse cx="0" cy="-8" rx="6" ry="14"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="500" cy="70" r="34" fill="#f7c948"/>
+  <path d="M0 250 Q150 220 300 245 T600 235 V320 H0 Z" fill="#e9c46a"/>
+  <path d="M0 275 Q160 255 320 275 T600 268 V320 H0 Z" fill="#d4a106"/>
+  <use href="#stalk" transform="translate(90,120)"/>
+  <use href="#stalk" transform="translate(140,95) rotate(-6)"/>
+  <use href="#stalk" transform="translate(190,125) rotate(5)"/>
+  <use href="#stalk" transform="translate(400,110) rotate(-4)"/>
+  <use href="#stalk" transform="translate(450,130) rotate(6)"/>
+  <g transform="translate(300,150)">
+    <circle r="62" fill="#fff" opacity=".85"/>
+    <ellipse cx="-20" cy="-8" rx="15" ry="24" fill="#c98a1b" transform="rotate(-20 -20 -8)"/>
+    <ellipse cx="18" cy="-12" rx="11" ry="17" fill="#e2a72e" transform="rotate(25 18 -12)"/>
+    <ellipse cx="4" cy="24" rx="13" ry="20" fill="#b7851a" transform="rotate(80 4 24)"/>
+    <line x1="-20" y1="-28" x2="-20" y2="12" stroke="#8a5f0c" stroke-width="2" transform="rotate(-20 -20 -8)"/>
+  </g>
+</svg>
