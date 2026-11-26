@@ -9,6 +9,7 @@
 import os
 import base64
 import streamlit as st
+import streamlit.components.v1 as components
 import joblib
 import pandas as pd
 import numpy as np
@@ -407,3 +408,18 @@ with tab_travel:
 
 # Pied de page
 footer()
+
+# Quand on clique dans un champ, son contenu est sélectionné : la nouvelle valeur saisie remplace directement l'ancienne
+components.html("""
+<script>
+const doc = window.parent.document;
+if (!doc.selectOnFocusAdded) {
+    doc.selectOnFocusAdded = true;
+    doc.addEventListener('focusin', (e) => {
+        const el = e.target;
+        if (el.tagName === 'INPUT' && (el.type === 'number' || el.type === 'text')) {
+            setTimeout(() => el.select(), 0);
+        }
+    });
+}
+</script>""", height=0)

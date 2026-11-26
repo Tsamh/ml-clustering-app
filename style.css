@@ -293,3 +293,8 @@
     font-size: .82rem;
     opacity: .7;
 }
+
+/* ---------- Composant invisible (sélection du contenu des champs au clic) ---------- */
+.stElementContainer:has(iframe[height="0"]) {
+    display: none;
+}
