@@ -9,7 +9,6 @@
 import os
 import base64
 import streamlit as st
-import streamlit.components.v1 as components
 import joblib
 import pandas as pd
 import numpy as np
@@ -410,7 +409,7 @@ with tab_travel:
 footer()
 
 # Quand on clique dans un champ, son contenu est sélectionné : la nouvelle valeur saisie remplace directement l'ancienne
-components.html("""
+st.iframe("""
 <script>
 const doc = window.parent.document;
 if (!doc.selectOnFocusAdded) {
@@ -422,4 +421,4 @@ if (!doc.selectOnFocusAdded) {
         }
     });
 }
-</script>""", height=0)
+</script>""", height=1)

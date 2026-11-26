@@ -295,6 +295,6 @@
 }
 
 /* ---------- Composant invisible (sélection du contenu des champs au clic) ---------- */
-.stElementContainer:has(iframe[height="0"]) {
+.stElementContainer:has(iframe[srcdoc*="selectOnFocusAdded"]) {
     display: none;
 }
