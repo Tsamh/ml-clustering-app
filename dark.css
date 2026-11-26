@@ -40,6 +40,13 @@
     color: var(--dk-text);
 }
 
+.stTabs [data-testid="stTab"]:nth-child(n+3) {
+    background: rgba(239, 68, 68, .22);
+}
+.stTabs [data-testid="stTab"]:nth-child(n+3)[aria-selected="true"] {
+    background: linear-gradient(120deg, #e11d48, #f97316);
+}
+
 /* ---------- Cartes ---------- */
 .card {
     background: var(--dk-surface);

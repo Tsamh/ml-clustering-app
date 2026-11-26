@@ -108,6 +108,17 @@
 .stTabs [data-testid="stTab"][aria-selected="true"] p {
     color: #fff !important;
 }
+/* Onglets des 2 datasets UCI (3e et 4e) : fond rouge clair par défaut */
+.stTabs [data-testid="stTab"]:nth-child(n+3) {
+    background: rgba(239, 68, 68, .16);
+}
+.stTabs [data-testid="stTab"]:nth-child(n+3):hover {
+    background: rgba(239, 68, 68, .26);
+}
+.stTabs [data-testid="stTab"]:nth-child(n+3)[aria-selected="true"] {
+    background: linear-gradient(120deg, #e11d48, #f97316);
+    box-shadow: 0 6px 16px rgba(225, 29, 72, .30);
+}
 .stTabs .react-aria-SelectionIndicator {
     display: none;
 }
