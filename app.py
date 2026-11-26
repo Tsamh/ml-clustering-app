@@ -412,13 +412,16 @@ footer()
 st.iframe("""
 <script>
 const doc = window.parent.document;
-if (!doc.selectOnFocusAdded) {
-    doc.selectOnFocusAdded = true;
-    doc.addEventListener('focusin', (e) => {
-        const el = e.target;
-        if (el.tagName === 'INPUT' && (el.type === 'number' || el.type === 'text')) {
-            setTimeout(() => el.select(), 0);
-        }
-    });
+// Ce composant est recréé quand la page change (ex. passage en mode sombre) :
+// on retire l'ancien écouteur et on installe le nouveau à chaque chargement
+if (doc.selectOnFocusHandler) {
+    doc.removeEventListener('focusin', doc.selectOnFocusHandler);
 }
+doc.selectOnFocusHandler = (e) => {
+    const el = e.target;
+    if (el.tagName === 'INPUT' && (el.type === 'number' || el.type === 'text')) {
+        window.parent.setTimeout(() => el.select(), 0);
+    }
+};
+doc.addEventListener('focusin', doc.selectOnFocusHandler);
 </script>""", height=1)
