@@ -18,7 +18,7 @@ from sklearn.preprocessing import normalize
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Configuration de la page
-st.set_page_config(page_title="ML Clustering App", page_icon="🧩", layout="wide")
+st.set_page_config(page_title="ML Clustering App", layout="wide")
 
 
 # Charger le fichier de style (style.css)
@@ -36,7 +36,7 @@ load_css('style.css')
 TEXTS = {
     'fr': {
         'hero_sub': "Examen ML 2 : Samba Hama TRAORE",
-        'stat_models': "modèles déployés", 'stat_cah': "CAH (meilleur modèle)", 'stat_uci': "datasets UCI",
+        'stat_models': "modèles déployés", 'stat_cah': "CAH (meilleur modèle)",
         'tab_wheat': "🌾 Graines de blé", 'tab_customer': "📶 Clients télécom",
         'tab_facebook': "📺 Facebook Live", 'tab_travel': "🧳 Avis de voyageurs",
         'mode_label': "Interface", 'simple': "Prédiction simple", 'multiple': "Prédiction multiple",
@@ -52,7 +52,7 @@ TEXTS = {
         'toast': "Prédiction terminée", 'toast_multi': "Prédictions terminées",
         'error': "Le fichier ne respecte pas le format attendu : ",
         'result': "Classe prédite", 'class': "Classe",
-        'footer': "Examen Machine Learning 2 · Samba Hama TRAORE · Streamlit & scikit-learn",
+        'footer': "Samba Hama TRAORE · Streamlit & scikit-learn",
         # Blé
         'wheat_title': "Segmentation de graines de blé",
         'wheat_text': """Ce modèle de clustering (CAH, 2 classes) regroupe les graines de blé à partir de 7 mesures
@@ -76,7 +76,7 @@ TEXTS = {
     },
     'en': {
         'hero_sub': "ML 2 exam: Samba Hama TRAORE",
-        'stat_models': "deployed models", 'stat_cah': "HAC (best model)", 'stat_uci': "UCI datasets",
+        'stat_models': "deployed models", 'stat_cah': "HAC (best model)",
         'tab_wheat': "🌾 Wheat seeds", 'tab_customer': "📶 Telecom customers",
         'tab_facebook': "📺 Facebook Live", 'tab_travel': "🧳 Travel reviews",
         'mode_label': "Interface", 'simple': "Single prediction", 'multiple': "Multiple prediction",
@@ -92,7 +92,7 @@ TEXTS = {
         'toast': "Prediction done", 'toast_multi': "Predictions done",
         'error': "The file does not match the expected format: ",
         'result': "Predicted cluster", 'class': "Cluster",
-        'footer': "Machine Learning 2 exam · Samba Hama TRAORE · Streamlit & scikit-learn",
+        'footer': "Samba Hama TRAORE · Streamlit & scikit-learn",
         # Wheat
         'wheat_title': "Wheat Seeds Segmentation",
         'wheat_text': """This clustering model (HAC, 2 clusters) groups wheat seeds from 7 morphological measures:
@@ -239,12 +239,11 @@ def card(image, title, text, badge, color, bg):
 def banner():
     st.markdown(f"""
     <div class="hero">
-      <div class="hero-title">🧩 Machine Learning Clustering App</div>
+      <div class="hero-title">Machine Learning Clustering App</div>
       <div class="hero-sub">{t('hero_sub')}</div>
       <div class="hero-stats">
         <div><b>4</b><span>{t('stat_models')}</span></div>
         <div><b>4</b><span>{t('stat_cah')}</span></div>
-        <div><b>2</b><span>{t('stat_uci')}</span></div>
       </div>
     </div>""", unsafe_allow_html=True)
 
